@@ -32,7 +32,7 @@ const CodeHighlighter = ({ code, language = "javascript" }: SyntaxHighlighterPro
         wrapLines={true}
         wrapLongLines={true}
         PreTag={({ children, ...props }) => (
-          <pre className="!m-0 !p-0" {...props}>
+          <pre className="!m-0 p-2" {...props}>
             {children}
           </pre>
         )}
